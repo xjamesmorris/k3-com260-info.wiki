@@ -1,0 +1,1 @@
+[Source commit 85d1f4127ea6a95d3361f70d77a44355b80385d0](https://github.com/xjamesmorris/k3-com260-info/commit/85d1f4127ea6a95d3361f70d77a44355b80385d0) | [Repository](https://github.com/xjamesmorris/k3-com260-info) | [Human authorship and LLM policy](https://github.com/xjamesmorris/k3-com260-info/blob/85d1f4127ea6a95d3361f70d77a44355b80385d0/LLM-POLICY.md)
