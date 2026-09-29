@@ -9,6 +9,9 @@ and NVMe route before they move into installation, kernel, virtualization, or
 contribution work. Get a Fedora shell, understand the limits of the recorded
 system, then use it for deliberate experiments or useful upstream reports.
 
+Note this is not an official Fedora project resource, it's user-developed and maintained.
+
+
 **Start with [Hardware and setup](https://github.com/xjamesmorris/k3-com260-info/wiki/Hardware-and-Setup).**
 If your hardware and serial console already match, go to
 [Install Fedora](https://github.com/xjamesmorris/k3-com260-info/wiki/Install-Fedora)
