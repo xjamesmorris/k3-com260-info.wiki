@@ -3,7 +3,7 @@
 - [Hardware and setup](https://github.com/xjamesmorris/k3-com260-info/wiki/Hardware-and-Setup)
 - [Console and recovery](https://github.com/xjamesmorris/k3-com260-info/wiki/Console-and-Recovery)
 - [Install Fedora](https://github.com/xjamesmorris/k3-com260-info/wiki/Install-Fedora)
-- [Recorded Fedora recipe](https://github.com/xjamesmorris/k3-com260-info/wiki/Fedora-Recipe)
+- [Fedora 45 recipe](https://github.com/xjamesmorris/k3-com260-info/wiki/Fedora-45-Recipe)
 
 ### Operate
 - [Maintain and update](https://github.com/xjamesmorris/k3-com260-info/wiki/Maintain-and-Update)
@@ -17,5 +17,7 @@
 
 ### Resources
 - [Ecosystem and resources](https://github.com/xjamesmorris/k3-com260-info/wiki/Ecosystem-and-Resources)
+- [Fedora 44 archive](https://github.com/xjamesmorris/k3-com260-info/wiki/Fedora-44-Archive)
 - [Status and sources](https://github.com/xjamesmorris/k3-com260-info/wiki/Status-and-Sources)
+- [Fedora 44 recipe (archive)](https://github.com/xjamesmorris/k3-com260-info/wiki/Fedora-Recipe)
 
