@@ -13,6 +13,7 @@
 - [Kernel and device-tree development](https://github.com/xjamesmorris/k3-com260-info/wiki/Kernel-and-Device-Tree-Development)
 - [KVM and QEMU](https://github.com/xjamesmorris/k3-com260-info/wiki/KVM-and-QEMU)
 - [AI and toolchains](https://github.com/xjamesmorris/k3-com260-info/wiki/AI-and-Toolchains)
+- [A100 and X100 experiments](https://github.com/xjamesmorris/k3-com260-info/wiki/A100-and-X100-Experiments)
 - [Contributing upstream](https://github.com/xjamesmorris/k3-com260-info/wiki/Contributing-Upstream)
 
 ### Resources
