@@ -1,7 +1,7 @@
 <!-- Generated; do not edit. SPDX-License-Identifier: GPL-2.0-only -->
 
 > **Archived Fedora 44 reference.** This is the retained September 25, 2026 bring-up record, not a new hardware result.
-> [Canonical source at 7e8c58f1308b822c857204ba600238e9699e3947](https://github.com/xjamesmorris/k3-com260-info/blob/7e8c58f1308b822c857204ba600238e9699e3947/k3-com260-fedora-howto/README.md). The original snapshot table below supplies this reference's hardware and stack metadata.
+> [Canonical source at 6b58ec0bc33c80e25429beb895925dc61aee63d3](https://github.com/xjamesmorris/k3-com260-info/blob/6b58ec0bc33c80e25429beb895925dc61aee63d3/k3-com260-fedora-howto/README.md). The original snapshot table below supplies this reference's hardware and stack metadata.
 > Only the manifest-enumerated Markdown links and the single `HOWTO` checkout path (the approved historical checkout-path correction) are adapted. All other source bytes, including commands and limitations, are retained.
 > [Installation orientation](https://github.com/xjamesmorris/k3-com260-info/wiki/Fedora-44-Archive) | [Current recovery authority](https://github.com/xjamesmorris/k3-com260-info/wiki/Console-and-Recovery#factory-recovery-only-when-needed) | [Home](https://github.com/xjamesmorris/k3-com260-info/wiki/Home)
 
